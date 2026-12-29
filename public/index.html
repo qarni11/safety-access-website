@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="color-scheme" content="only light">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Safety Access | شركة المدخل الآمن</title>
-<meta name="description" content="شركة المدخل الآمن للصناعات المحدودة، الدمام: رافعات، سقالات، أعمال مدنية، حماية من الحريق، أنظمة سلامة، أبواب، وعمالة فنية للمشاريع.">
+<title>Safety Access | Contracting, equipment and safety systems</title>
+<meta name="description" content="Safety Access Industries Co. Ltd., Dammam, Saudi Arabia: cranes, scaffolding, civil works, fire protection, safety systems, doors and skilled manpower for projects.">
 <link rel="canonical" href="https://safetyaccess.net/">
-<meta property="og:title" content="Safety Access | شركة المدخل الآمن"><meta property="og:description" content="مقاولات ومعدات وأنظمة سلامة للمشاريع"><meta property="og:url" content="https://safetyaccess.net/">
+<meta property="og:title" content="Safety Access"><meta property="og:description" content="Contracting, equipment and safety systems for projects"><meta property="og:url" content="https://safetyaccess.net/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23ae1f28'/%3E%3Cpath d='M9 26V6h14v20M5 26h22M19 16v2' fill='none' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap">
 <style>
@@ -210,9 +210,8 @@ document.addEventListener('click',e=>{if(e.target.closest('a[href="#contact"],a[
 const els=[...document.querySelectorAll('[data-en]')];els.forEach(x=>x._ar=x.innerHTML);
 const set=v=>{en=v;const h=document.documentElement;h.lang=en?'en':'ar';h.dir=en?'ltr':'rtl';
  els.forEach(x=>en?x.textContent=x.dataset.en:x.innerHTML=x._ar);
- $('lang').textContent=en?'العربية':'English';$('lang').lang=en?'ar':'en';document.querySelector('.wall').setAttribute('aria-label',en?'Door types':'أنواع الأبواب');draw();
- try{localStorage.sa_lang=en?'en':'ar'}catch{}};
-$('lang').addEventListener('click',()=>{set(!en);view()});
-let s='ar';try{s=localStorage.sa_lang}catch{}set(s==='en');go();
+ $('lang').textContent=en?'العربية':'English';$('lang').lang=en?'ar':'en';document.querySelector('.wall').setAttribute('aria-label',en?'Door types':'أنواع الأبواب');draw();};
+$('lang').addEventListener('click',()=>{set(!en);try{localStorage.sa_choice=en?'en':'ar'}catch{}view()});
+let s;try{s=localStorage.sa_choice}catch{}set(s!=='ar');go();
 }</script>
 </body></html>
