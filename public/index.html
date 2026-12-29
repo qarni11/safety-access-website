@@ -109,12 +109,12 @@ nav{display:flex;gap:22px;margin-inline-start:auto}nav a{text-decoration:none;pa
 #contact .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px 60px;align-items:end}
 #contact .mail{display:inline-block;margin-top:14px;font-size:clamp(21px,3.4vw,34px);font-weight:700;overflow-wrap:anywhere;text-underline-offset:8px;text-decoration-thickness:2px}
 #contact p{margin-top:10px}
-#contact .btn{background:#fff;color:var(--red)}#contact .wa{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin-top:24px;font-size:19px;font-weight:500}#contact .btn{font-size:16px}#contact .num{text-decoration:none;padding:8px 0}
+#contact .btn{background:#fff;color:var(--red)}#contact .wa{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin-top:24px;font-size:19px;font-weight:500}#contact .btn{font-size:16px}
 footer{background:#2a2b2d;color:#dcdcdd;padding:24px max(5vw,16px);font-size:14px}footer .in{display:flex;flex-wrap:wrap;gap:6px 28px}
 @media(max-width:760px){#contact .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="contact"><div class="in"><div><h2 data-en="Get in touch">تواصل معنا</h2><a class="mail" dir="ltr" href="mailto:info@safetyaccess.net">info@safetyaccess.net</a>
-<p class="wa"><a class="btn" href="https://wa.me/966567980760" target="_blank" rel="noopener" data-en="Message us on WhatsApp">تواصل عبر واتساب</a> <a class="num" dir="ltr" href="https://wa.me/966567980760" target="_blank" rel="noopener">+966 56 798 0760</a></p></div>
+<p class="wa"><a class="btn" href="https://wa.me/966567980760" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.800 13.500L3 21l4.600-1.200A9 9 0 1 0 12 3z"/><path d="M8 10.500h8M8 14h5"/></svg><span data-en="Contact us on WhatsApp">تواصل معنا عبر واتساب</span></a></p></div>
 <p data-en="For enquiries and quotations, please share the city, the service required, and drawings or quantities if available.">للاستفسارات وطلبات التسعير، نرجو ذكر المدينة والخدمة المطلوبة، وإرفاق المخططات أو الكميات إن وجدت.</p></div></section>
 </main>
 <style>
@@ -147,6 +147,9 @@ nav a,#lang{font-size:14px}#lang{padding-inline:13px}
 footer{font-size:13px;padding-block:18px}
 @media(min-width:900px){#cards{grid-template-columns:repeat(3,minmax(0,1fr))}#cards article:last-child{grid-column:auto}}
 @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero div{padding-block:28px 10px}.hero svg{width:82%;margin-inline-start:auto}#scope ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}#services p,#cards p,#order p{font-size:14px}}
+#contact .wa .btn{gap:12px;min-height:58px;padding:10px 28px;font-size:18px;font-weight:600;color:#1f2022;border-radius:6px}#contact .wa .btn:hover{background:#f1efec}
+#contact .wa svg{width:28px;height:28px;flex:none;fill:none;stroke:#128c4a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:560px){#contact .wa .btn{width:100%;justify-content:center}}
 </style>
 
 <footer><div class="in"><span data-en="Safety Access Industries Co. Ltd.">شركة المدخل الآمن للصناعات المحدودة</span><span data-en="Bldg. 3653, Dammam 32415-7460, Saudi Arabia">مبنى 3653، الدمام <bdi dir="ltr">32415-7460</bdi>، المملكة العربية السعودية</span><span data-en="C.R. 2050090938">سجل تجاري <bdi>2050090938</bdi></span></div></footer>
